@@ -5,3 +5,7 @@ body {
   font-family: 'Public Sans', sans-serif;
   /* overflow: hidden; */
 }
+
+.container {
+  @apply max-w-[1400px] mx-auto px-6 md:px-12 lg:px-20;
+}
