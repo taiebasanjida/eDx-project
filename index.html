@@ -60,79 +60,63 @@
   </nav>
     </section>
 
-    <!-- Banner Section -->
-  <section class=" max-w-[1400px] mx-auto px-6 md:px-12 lg:px-20  py-12 flex flex-col md:flex-row items-center justify-between  gap-4">
-
-    <!-- Left Div -->
-    <div class="md:w-1/2 space-y-6 text-center md:text-left">
-
-      <!-- Small Text -->
-      <p class="text-[24px] font-semibold leading-[32px]" style="color: rgba(32,180,134,1); letter-spacing: 0.2%;">
+<!-- banner -->
+    <section class="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-20 py-12">
+  <div class="flex flex-col md:flex-row items-center justify-between gap-10">
+    
+    <div class="md:w-1/2 space-y-6 text-center md:text-left sm:px-6">
+      <p class="text-[24px] font-semibold text-[#20B486] tracking-wide">
         START TO SUCCESS
       </p>
 
-      <!-- Heading -->
       <h2 class="text-[40px] md:text-[56px] font-semibold leading-[56px] md:leading-[72px] text-gray-900">
-        Access To <span class="text-[#20B486]">5000+</span> Courses<br>
-        from <span class="text-[#20B486]">300</span> Instructors <br>
+        Access To <span class="text-[#20B486]">5000+</span> Courses<br />
+        from <span class="text-[#20B486]">300</span> Instructors <br />
         & Institutions
       </h2>
 
-      <!-- Paragraph -->
-      <p class="text-gray-700 text-lg leading-6 max-w-md">
+      <p class="text-gray-700 text-lg leading-6 max-w-md mx-auto md:mx-0">
         Various versions have evolved over the years, sometimes by accident.
       </p>
 
-      <!-- Input with Search Icon -->
       <div class="relative w-full max-w-md mx-auto md:mx-0">
-        <input 
-          type="text" 
-          placeholder="What do you want to learn?" 
-          class="w-full py-3 px-4 pr-12 rounded-lg bg-white border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+        <input
+          type="text"
+          placeholder="What do you want to learn?"
+          class="w-full py-3 px-4 pr-12 rounded-lg bg-white border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#20B486]"
         />
-        <i class="fa-solid fa-magnifying-glass absolute right-4 top-1/2 transform -translate-y-1/2 text-gray-500"></i>
+        <i
+          class="fa-solid fa-magnifying-glass absolute right-4 top-1/2 transform -translate-y-1/2 text-gray-500"
+        ></i>
       </div>
-
     </div>
 
-    <!-- Right Div (Image Placeholder) -->
-    <div class="md:w-1/2 flex justify-center">
-     <!-- Right Div -->
-        <div class="md:w-1/2 relative flex justify-center mt-10 md:mt-0">
+    <div class="md:w-1/2 flex justify-center relative sm:px-6">
+      <div class="flex items-center justify-center mt-8 mb-8 w-fit mx-auto relative">
+        <img
+          class="w-[200px] sm:w-[240px] md:w-[260px] lg:w-[280px] h-[300px] sm:h-[340px] md:h-[360px] lg:h-[380px] 
+                 rounded-2xl rotate-[-8deg] shadow-lg object-cover"
+          src="./assets/Pasted image.png"
+          alt="First Image"
+        />
 
-  <!-- First Image (top) -->
-  <div class="relative flex flex-col sm:flex-col md:flex-row md:justify-center md:items-center">
-  <!-- First Image -->
-  <img 
-    src="./assets/Pasted image.png" 
-    alt="First Image"
-    class="rounded-lg shadow-md z-10 h-64 md:h-72 w-full md:w-auto object-cover"
-  />
+        <img
+          class="w-[200px] sm:w-[240px] md:w-[260px] lg:w-[280px] h-[300px] sm:h-[340px] md:h-[360px] lg:h-[380px] 
+                 rounded-2xl relative right-6 sm:right-8 md:right-10 rotate-[8deg] shadow-lg object-cover z-20"
+          src="./assets/Pasted image (2).png"
+          alt="Second Image"
+        />
 
-  <!-- Second Image -->
-  <img 
-    src="./assets/Pasted image (2).png" 
-    alt="Second Image"
-    class="rounded-lg shadow-md h-64 md:h-72 w-full md:w-auto object-cover 
-           md:absolute md:top-14 md:left-1/2 md:transform md:translate-x-24 md:-translate-y-16 md:z-20"
-  />
-</div>
-
-  <!-- Div over 2nd Image (Right side) -->
-  <div class="absolute top-48 -right-48 transform translate-x-6 -translate-y-0 bg-[#20B486] rounded-lg px-4 py-2 flex items-center space-x-2 z-30 shadow-lg">
-    <!-- Star Icon -->
-    <i class="fa-solid fa-star text-white"></i>
-    <!-- Paragraph -->
-    <p class="text-white font-medium">Featured</p>
+        <div
+          class="absolute bottom-6 right-4 sm:bottom-8 sm:right-8 md:bottom-10 md:right-10 
+                 bg-[#20B486] rounded-lg px-4 py-2 flex items-center space-x-2 z-30 shadow-xl"
+        >
+          <i class="fa-solid fa-star text-white"></i>
+          <p class="text-white font-medium text-sm sm:text-base">Featured</p>
+        </div>
+      </div>
+    </div>
   </div>
-
-</div>
-
-
-</div>
-
-</div>
-
 </section>
 
  <!-- course section -->
@@ -424,63 +408,78 @@
   </div>
 </section>
 
-
 <!-- achivement section -->
 
-<section class="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-20 py-12">
+<section class="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-20 py-12 overflow-visible">
   <!-- Title -->
-  <h2 class="text-3xl font-bold mb-2 text-center md:text-left">Our <span class="text-[#20B486]">Achivement</span></h2>
+  <h2 class="text-3xl font-bold mb-2 text-center md:text-left">
+    Our <span class="text-[#20B486]">Achievement</span>
+  </h2>
   <p class="text-gray-600 mb-8 text-center md:text-left">
-    Various versions have evolved over the years, sometimes by accident, 
+    Various versions have evolved over the years, sometimes by accident,
   </p>
 
   <!-- Parent Div -->
   <div class="flex flex-col md:flex-row items-center justify-between gap-4 md:gap-6 w-full">
     <!-- Left Div -->
-    <div class="grid grid-cols-2 gap-3 w-full md:w-1/2">
+    <div class="grid grid-cols-2 gap-6 w-full md:w-1/2 mb-10 mx-auto">
       <!-- Icon 1 -->
-      <div class="flex items-center gap-2">
-        <i class="fa-solid fa-user-graduate text-2xl text-[#20B486]"></i>
-        <span class="font-medium">Students</span>
+      <div class="flex items-center gap-3">
+        <i class="fa-solid fa-user-graduate text-3xl text-[#20B486]"></i>
+        <span class="font-semibold text-lg">Students</span>
       </div>
 
       <!-- Icon 2 -->
-      <div class="flex items-center gap-2">
-        <i class="fa-solid fa-users text-2xl text-pink-500"></i>
-        <span class="font-medium">Users</span>
+      <div class="flex items-center gap-3">
+        <i class="fa-solid fa-users text-3xl text-pink-500"></i>
+        <span class="font-semibold text-lg">Users</span>
       </div>
 
       <!-- Icon 3 -->
-      <div class="flex items-center gap-2">
-        <i class="fa-solid fa-video text-2xl text-pink-500"></i>
-        <span class="font-medium">Videos</span>
+      <div class="flex items-center gap-3">
+        <i class="fa-solid fa-video text-3xl text-pink-500"></i>
+        <span class="font-semibold text-lg">Videos</span>
       </div>
 
       <!-- Icon 4 -->
-      <div class="flex items-center gap-2">
-        <i class="fa-solid fa-graduation-cap text-2xl text-[#20B486]"></i>
-        <span class="font-medium">Education</span>
+      <div class="flex items-center gap-3">
+        <i class="fa-solid fa-graduation-cap text-3xl text-[#20B486]"></i>
+        <span class="font-semibold text-lg">Education</span>
       </div>
     </div>
 
-    
-   
     <!-- Right Div -->
-    <div class="relative flex items-center justify-center w-full md:w-1/2">
-      <!-- Background Shape -->
-      <div
-        class="absolute bg-[#FFC27A] rounded-[80px] 
-        w-[220px] h-[208px] sm:w-[240px] sm:h-[210px] md:w-[260px] md:h-[208px] 
-        left-1/2 -translate-x-1/2"
-      ></div>
+    <div class="relative flex items-end justify-center w-full md:w-1/2 h-64">
+      <!-- Decorative Elements -->
+      <i class="fa-solid fa-star absolute top-4 left-8 text-blue-500 text-2xl z-20"></i>
+      <div class="absolute top-8 right-12 w-3 h-3 bg-[#20B486] rounded-full z-20"></div>
+      <div class="absolute top-20 right-4 w-2 h-2 bg-yellow-400 rounded-full z-20"></div>
+      <div class="absolute bottom-20 right-8 w-2.5 h-2.5 bg-red-400 rounded-full z-20"></div>
+      <div class="absolute bottom-8 left-4 w-2 h-2 bg-gray-800 rounded-full z-20"></div>
+      <div class="absolute bottom-4 left-12 w-1.5 h-1.5 bg-gray-800 rounded-full z-20"></div>
+      <i class="fa-solid fa-star absolute bottom-2 right-20 text-yellow-400 text-lg z-20"></i>
 
-      <!-- Image (on top of bg div) -->
+      <!-- Background Shape -->
+      <div class="absolute bg-[#FFC27A] rounded-[80px] w-[260px] h-[230px] bottom-0 left-1/2 -translate-x-1/2 z-0"></div>
+
+      <!-- Image -->
       <img
         src="./assets/Pasted image (15).png"
         alt="Feature"
-        class="relative z-10 w-52 h-52 object-cover rounded-xl shadow-lg"
+        class="absolute z-10 w-56 h-70 object-cover object-top rounded-xl shadow-lg bottom-0 left-1/2 -translate-x-1/2"
+        style="object-position: top center;"
       />
     </div>
+  </div>
+
+  <!-- Button Div -->
+  <div class="flex flex-wrap items-center justify-center sm:justify-between md:justify-between w-full max-w-md mx-auto mt-10 gap-4">
+    <button class="bg-[#20B486] text-white px-6 py-2 rounded-lg font-semibold hover:bg-[#179f70] transition-all duration-200">
+      Get Started
+    </button>
+    <button class="border border-[#20B486] text-[#20B486] px-6 py-2 rounded-lg font-semibold hover:bg-[#20B486] hover:text-white transition-all duration-200">
+      Learn More
+    </button>
   </div>
 </section>
 
@@ -604,6 +603,8 @@
 
   </div>
 </footer>
+
+<script src="./index.js"></script>
 
 </body>
 </html>
