@@ -1,153 +1,111 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link rel="stylesheet" href="./css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>eDex Landing Page</title>
 </head>
 <body>
-  <!-- navbar section -->
-    <section>
-        <nav class="bg-white shadow-md max-w-[1400px] mx-auto px-6 md:px-12 lg:px-20 py-4 flex items-center justify-between">
-    
-    <!-- Logo -->
-    <div class="text-2xl font-bold">
-        <h2 class="italic text-3xl font-semibold text-[#FFC27A]">
-    <span class="text-[#20B486] italic">e</span>Dex
-    </h2>
 
+<!-- Navbar -->
+<section class="bg-white border-b border-gray-200">
+  <div class="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-20 py-6 flex items-center justify-between box-border">
+    <!-- Logo -->
+    <div class="text-3xl font-semibold italic text-orange-400">
+      <span class="text-[#20B486] italic">e</span>Dex
     </div>
 
-    <!-- Hamburger Button (for mobile) -->
+    <!-- Mobile Menu Toggle -->
     <input type="checkbox" id="menu-toggle" class="peer hidden" />
-    <label for="menu-toggle" class="md:hidden cursor-pointer">
-      <i class="fa-solid fa-bars text-2xl text-gray-700"></i>
+    <label for="menu-toggle" class="md:hidden cursor-pointer text-gray-700 text-2xl z-20">
+      <i class="fa-solid fa-bars"></i>
     </label>
 
-    <!-- Menu Items -->
+    <!-- Navigation Links -->
     <div
-      class="hidden md:flex space-x-6 text-gray-700 font-medium peer-checked:flex peer-checked:flex-col peer-checked:absolute peer-checked:top-16 peer-checked:left-0 peer-checked:bg-white peer-checked:w-full peer-checked:p-4 peer-checked:shadow-md"
-    >
-      <a href="#" class="hover:text-[#20B486] transition">Home</a>
-      <a href="#" class="hover:text-[#20B486] transition">About</a>
-      <a href="#" class="hover:text-[#20B486] transition">Course</a>
-      <a href="#" class="hover:text-[#20B486] transition">Blog</a>
-      <a href="#" class="hover:text-[#20B486] transition">Contact</a>
+      class="hidden md:flex space-x-6 text-gray-700 font-medium md:items-center md:relative
+             peer-checked:flex peer-checked:flex-col peer-checked:absolute peer-checked:top-20 peer-checked:left-0
+             peer-checked:bg-white peer-checked:w-full peer-checked:p-4 peer-checked:shadow-md
+             md:peer-checked:flex-row md:peer-checked:static md:peer-checked:bg-transparent md:peer-checked:p-0 md:peer-checked:shadow-none">
+      <a href="#" class="hover:text-[#20B486] transition py-2 md:py-0">Home</a>
+      <a href="#" class="hover:text-[#20B486] transition py-2 md:py-0">About</a>
+      <a href="#" class="hover:text-[#20B486] transition py-2 md:py-0">Course</a>
+      <a href="#" class="hover:text-[#20B486] transition py-2 md:py-0">Blog</a>
+      <a href="#" class="hover:text-[#20B486] transition py-2 md:py-0">Contact</a>
     </div>
 
-    <!-- Icons -->
-<div class="hidden md:flex items-center space-x-4 text-gray-600 text-xl">
+    <!-- Right Section -->
+    <div class="hidden md:flex items-center space-x-4 text-gray-600 text-lg">
+      <i class="fa-solid fa-bag-shopping"></i>
+      <span class="cursor-pointer hover:text-[#20B486] font-medium">Login</span>
+      <button class="bg-[#20B486] text-white px-4 py-1 rounded-lg hover:bg-green-600 transition font-medium">
+        Sign Up
+      </button>
+    </div>
+  </div>
+</section>
 
-  <!-- Icon -->
-  
-    <i class="fa-solid fa-bag-shopping"></i>
-  <!-- Login text -->
-  <span class="cursor-pointer hover:text-[#20B486]">Login</span>
 
-  <!-- Sign Up button -->
-  <button class="bg-[#20B486] text-white px-4 py-1 rounded-lg hover:bg-blue-700 transition">
-    Sign Up
-  </button>
 
-</div>
 
-  </nav>
-    </section>
-
-<!-- banner -->
-    <section class="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-20 py-12">
-  <div class="flex flex-col md:flex-row items-center justify-between gap-10">
-    
-    <div class="md:w-1/2 space-y-6 text-center md:text-left sm:px-6">
-      <p class="text-[24px] font-semibold text-[#20B486] tracking-wide">
-        START TO SUCCESS
-      </p>
-
+<!-- Banner -->
+<section class="bg-white">
+  <div class="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-20 py-12 flex flex-col md:flex-row items-center justify-between gap-10">
+    <div class="md:w-1/2 space-y-6 text-center md:text-left">
+      <p class="text-[24px] font-semibold text-[#20B486] tracking-wide">START TO SUCCESS</p>
       <h2 class="text-[40px] md:text-[56px] font-semibold leading-[56px] md:leading-[72px] text-gray-900">
         Access To <span class="text-[#20B486]">5000+</span> Courses<br />
-        from <span class="text-[#20B486]">300</span> Instructors <br />
-        & Institutions
+        from <span class="text-[#20B486]">300</span> Instructors & Institutions
       </h2>
-
       <p class="text-gray-700 text-lg leading-6 max-w-md mx-auto md:mx-0">
         Various versions have evolved over the years, sometimes by accident.
       </p>
+    <div class="relative w-full max-w-md mx-auto md:mx-0 shadow-lg rounded-lg p-1 bg-white">
+  <input 
+    type="text" 
+    placeholder="What do you want to learn?" 
+    class="w-full py-3 px-4 pr-12 rounded-lg border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#20B486]" 
+  />
+  <i class="fa-solid fa-magnifying-glass absolute right-4 top-1/2 transform -translate-y-1/2 text-gray-500"></i>
+</div>
 
-      <div class="relative w-full max-w-md mx-auto md:mx-0">
-        <input
-          type="text"
-          placeholder="What do you want to learn?"
-          class="w-full py-3 px-4 pr-12 rounded-lg bg-white border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#20B486]"
-        />
-        <i
-          class="fa-solid fa-magnifying-glass absolute right-4 top-1/2 transform -translate-y-1/2 text-gray-500"
-        ></i>
-      </div>
     </div>
 
-    <div class="md:w-1/2 flex justify-center relative sm:px-6">
-      <div class="flex items-center justify-center mt-8 mb-8 w-fit mx-auto relative">
-        <img
-          class="w-[200px] sm:w-[240px] md:w-[260px] lg:w-[280px] h-[300px] sm:h-[340px] md:h-[360px] lg:h-[380px] 
-                 rounded-2xl rotate-[-8deg] shadow-lg object-cover"
-          src="./assets/Pasted image.png"
-          alt="First Image"
-        />
-
-        <img
-          class="w-[200px] sm:w-[240px] md:w-[260px] lg:w-[280px] h-[300px] sm:h-[340px] md:h-[360px] lg:h-[380px] 
-                 rounded-2xl relative right-6 sm:right-8 md:right-10 rotate-[8deg] shadow-lg object-cover z-20"
-          src="./assets/Pasted image (2).png"
-          alt="Second Image"
-        />
-
-        <div
-          class="absolute bottom-6 right-4 sm:bottom-8 sm:right-8 md:bottom-10 md:right-10 
-                 bg-[#20B486] rounded-lg px-4 py-2 flex items-center space-x-2 z-30 shadow-xl"
-        >
-          <i class="fa-solid fa-star text-white"></i>
-          <p class="text-white font-medium text-sm sm:text-base">Featured</p>
-        </div>
+    <div class="md:w-1/2 flex justify-center relative">
+      <img src="./assets/Pasted image.png" alt="Banner Image 1" class="w-[260px] h-[360px] rounded-2xl rotate-[-8deg] shadow-lg object-cover" />
+      <img src="./assets/Pasted image (2).png" alt="Banner Image 2" class="w-[260px] h-[360px] rounded-2xl relative right-10 rotate-[8deg] shadow-lg object-cover z-20" />
+      <div class="absolute bottom-10 right-10 bg-[#20B486] rounded-lg px-4 py-2 flex items-center space-x-2 z-30 shadow-xl">
+        <i class="fa-solid fa-star text-white"></i>
+        <p class="text-white font-medium text-sm">Featured</p>
       </div>
     </div>
   </div>
 </section>
 
- <!-- course section -->
-
-<section class="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-20 py-12">
-  <div class="flex flex-col md:flex-row gap-6">
-
-    <!-- Left Div: Heading -->
-    <div class="flex-1 flex items-start md:items-start md:pr-4">
-      <h2 class="text-3xl md:text-4xl font-semibold text-gray-900 leading-snug">
-        Most <br>
-        <span class="text-[#20B486]">Popular Courses</span>
-      </h2>
-    </div>
-
-    <!-- Right Div: Cards -->
-    <div class="flex-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-4 gap-6">
-
-      <!-- Card 1 -->
-      <div class="bg-white rounded-lg shadow-md flex flex-col hover:shadow-xl transition duration-300">
-        <div class="relative">
-          <img src="./assets/Pasted image (3).png" alt="Course" class="w-full h-auto object-cover rounded-lg p-2">
-          <button class="absolute top-4 left-4 bg-gray-200 text-gray-800 text-xs font-medium px-3 py-1 rounded-md shadow-sm hover:bg-gray-300 transition">
-            Design
-          </button>
-        </div>
-        <p class="text-gray-700 text-sm px-4 mt-2 flex-1">
-          Various versions have evolved 
-        </p>
-        <div class="flex items-center px-4 mt-2">
-          <div class="flex items-center space-x-0.5">
+<!-- Popular Courses -->
+<section class="bg-[rgba(233,248,243,0.7)]">
+  <div class="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-20 py-12">
+    <div class="flex flex-col md:flex-row gap-6">
+      <div class="flex-1 flex items-start md:pr-4">
+        <h2 class="text-3xl md:text-4xl font-semibold text-gray-900 leading-snug">
+          Most <br>
+          <span class="text-[#20B486]">Popular Courses</span>
+        </h2>
+      </div>
+      <div class="flex-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Course Cards -->
+        <!-- Card 1 -->
+        <div class="bg-white rounded-lg shadow-md flex flex-col hover:shadow-xl transition duration-300 p-4">
+          <div class="relative">
+            <img src="./assets/Pasted image (3).png" alt="Course" class="w-full h-auto object-cover rounded-lg p-2">
+            <button class="absolute top-4 left-4 bg-gray-200 text-gray-800 text-xs font-medium px-3 py-1 rounded-md shadow-sm hover:bg-gray-300 transition">
+              Design
+            </button>
+          </div>
+          <p class="text-gray-700 text-sm mt-2 flex-1">Learn UI/UX design from scratch.</p>
+          <div class="flex items-center mt-2 space-x-1">
             <i class="fa-solid fa-star text-yellow-400"></i>
             <i class="fa-solid fa-star text-yellow-400"></i>
             <i class="fa-solid fa-star text-yellow-400"></i>
@@ -155,26 +113,21 @@
             <i class="fa-solid fa-star text-yellow-400"></i>
             <span class="text-gray-500 text-sm ml-1">(4.9)</span>
           </div>
+          <div class="flex items-center justify-between mt-2 pb-2">
+            <p class="text-gray-800 font-medium text-sm">$500</p>
+            <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
+          </div>
         </div>
-        <div class="flex items-center justify-between px-4 mt-2 pb-4">
-          <p class="text-gray-800 font-medium text-sm">$500</p>
-          <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
-        </div>
-      </div>
-
-      <!-- Card 2 -->
-      <div class="bg-white rounded-lg shadow-md flex flex-col hover:shadow-xl transition duration-300">
-        <div class="relative">
-          <img src="./assets/Pasted image (4).png" alt="Course" class="w-full h-auto object-cover rounded-lg p-2">
-          <button class="absolute top-4 left-4 bg-gray-200 text-gray-800 text-xs font-medium px-3 py-1 rounded-md shadow-sm hover:bg-gray-300 transition">
-            Development
-          </button>
-        </div>
-        <p class="text-gray-700 text-sm px-4 mt-2 flex-1">
-          Various versions have evolved 
-        </p>
-        <div class="flex items-center px-4 mt-2">
-          <div class="flex items-center space-x-0.5">
+        <!-- Card 2 -->
+        <div class="bg-white rounded-lg shadow-md flex flex-col hover:shadow-xl transition duration-300 p-4">
+          <div class="relative">
+            <img src="./assets/Pasted image (4).png" alt="Course" class="w-full h-auto object-cover rounded-lg p-2">
+            <button class="absolute top-4 left-4 bg-gray-200 text-gray-800 text-xs font-medium px-3 py-1 rounded-md shadow-sm hover:bg-gray-300 transition">
+              Development
+            </button>
+          </div>
+          <p class="text-gray-700 text-sm mt-2 flex-1">Learn React and build real-world apps.</p>
+          <div class="flex items-center mt-2 space-x-1">
             <i class="fa-solid fa-star text-yellow-400"></i>
             <i class="fa-solid fa-star text-yellow-400"></i>
             <i class="fa-solid fa-star text-yellow-400"></i>
@@ -182,26 +135,21 @@
             <i class="fa-solid fa-star text-yellow-400"></i>
             <span class="text-gray-500 text-sm ml-1">(4.8)</span>
           </div>
+          <div class="flex items-center justify-between mt-2 pb-2">
+            <p class="text-gray-800 font-medium text-sm">$600</p>
+            <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
+          </div>
         </div>
-        <div class="flex items-center justify-between px-4 mt-2 pb-4">
-          <p class="text-gray-800 font-medium text-sm">$500</p>
-          <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
-        </div>
-      </div>
-
-      <!-- Card 3 -->
-      <div class="bg-white rounded-lg shadow-md flex flex-col hover:shadow-xl transition duration-300">
-        <div class="relative">
-          <img src="./assets/Pasted image (5).png" alt="Course" class="w-full h-auto object-cover rounded-lg p-2">
-          <button class="absolute top-4 left-4 bg-gray-200 text-gray-800 text-xs font-medium px-3 py-1 rounded-md shadow-sm hover:bg-gray-300 transition">
-            Marketing
-          </button>
-        </div>
-        <p class="text-gray-700 text-sm px-4 mt-2 flex-1">
-          Various versions have evolved 
-        </p>
-        <div class="flex items-center px-4 mt-2">
-          <div class="flex items-center space-x-0.5">
+        <!-- Card 3 -->
+        <div class="bg-white rounded-lg shadow-md flex flex-col hover:shadow-xl transition duration-300 p-4">
+          <div class="relative">
+            <img src="./assets/Pasted image (5).png" alt="Course" class="w-full h-auto object-cover rounded-lg p-2">
+            <button class="absolute top-4 left-4 bg-gray-200 text-gray-800 text-xs font-medium px-3 py-1 rounded-md shadow-sm hover:bg-gray-300 transition">
+              Marketing
+            </button>
+          </div>
+          <p class="text-gray-700 text-sm mt-2 flex-1">Master digital marketing strategies.</p>
+          <div class="flex items-center mt-2 space-x-1">
             <i class="fa-solid fa-star text-yellow-400"></i>
             <i class="fa-solid fa-star text-yellow-400"></i>
             <i class="fa-solid fa-star text-yellow-400"></i>
@@ -209,391 +157,338 @@
             <i class="fa-solid fa-star text-yellow-400"></i>
             <span class="text-gray-500 text-sm ml-1">(4.7)</span>
           </div>
-        </div>
-        <div class="flex items-center justify-between px-4 mt-2 pb-4">
-          <p class="text-gray-800 font-medium text-sm">$500</p>
-          <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
-        </div>
-      </div>
-
-      <!-- Card 4 -->
-      <div class="bg-white rounded-lg shadow-md flex flex-col hover:shadow-xl transition duration-300">
-        <div class="relative">
-          <img src="./assets/Pasted image (3).png" alt="Course" class="w-full h-auto object-cover rounded-lg p-2">
-          <button class="absolute top-4 left-4 bg-gray-200 text-gray-800 text-xs font-medium px-3 py-1 rounded-md shadow-sm hover:bg-gray-300 transition">
-            UI/UX
-          </button>
-        </div>
-        <p class="text-gray-700 text-sm px-4 mt-2 flex-1">
-          Various versions have evolved 
-        </p>
-        <div class="flex items-center px-4 mt-2">
-          <div class="flex items-center space-x-0.5">
-            <i class="fa-solid fa-star text-yellow-400"></i>
-            <i class="fa-solid fa-star text-yellow-400"></i>
-            <i class="fa-solid fa-star text-yellow-400"></i>
-            <i class="fa-solid fa-star text-yellow-400"></i>
-            <i class="fa-solid fa-star text-yellow-400"></i>
-            <span class="text-gray-500 text-sm ml-1">(4.9)</span>
+          <div class="flex items-center justify-between mt-2 pb-2">
+            <p class="text-gray-800 font-medium text-sm">$450</p>
+            <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
           </div>
         </div>
-        <div class="flex items-center justify-between px-4 mt-2 pb-4">
-          <p class="text-gray-800 font-medium text-sm">$500</p>
-          <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
+        <!-- Card 4 -->
+        <div class="bg-white rounded-lg shadow-md flex flex-col hover:shadow-xl transition duration-300 p-4">
+          <div class="relative">
+            <img src="./assets/Pasted image (4).png" alt="Course" class="w-full h-auto object-cover rounded-lg p-2">
+            <button class="absolute top-4 left-4 bg-gray-200 text-gray-800 text-xs font-medium px-3 py-1 rounded-md shadow-sm hover:bg-gray-300 transition">
+              Business
+            </button>
+          </div>
+          <p class="text-gray-700 text-sm mt-2 flex-1">Learn entrepreneurship and management skills.</p>
+          <div class="flex items-center mt-2 space-x-1">
+            <i class="fa-solid fa-star text-yellow-400"></i>
+            <i class="fa-solid fa-star text-yellow-400"></i>
+            <i class="fa-solid fa-star text-yellow-400"></i>
+            <i class="fa-solid fa-star text-yellow-400"></i>
+            <i class="fa-solid fa-star text-yellow-400"></i>
+            <span class="text-gray-500 text-sm ml-1">(4.6)</span>
+          </div>
+          <div class="flex items-center justify-between mt-2 pb-2">
+            <p class="text-gray-800 font-medium text-sm">$550</p>
+            <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
+          </div>
         </div>
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- button section -->
-<section class="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-20 py-12 text-gray-800">
-
-  <!-- Section Title -->
-  <div class="text-center mb-10">
-    <h2 class="text-3xl md:text-4xl font-semibold mb-4">Explore Our <span class="text-[#20B486]">Categories</span></h2>
-    <p class="text-gray-600 max-w-2xl mx-auto">
-      Choose from a variety of courses designed to help you achieve your learning goals.
-    </p>
-  </div>
-
-  <!-- Buttons Grid -->
-  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-
-    <!-- Single Button -->
-    <button class="flex items-center justify-between bg-white rounded-lg shadow-md px-4 py-3 hover:shadow-lg transition duration-300">
-      <div class="flex items-center gap-3">
-        <i class="fa-solid fa-laptop-code text-[#20B486] text-lg"></i>
-        <p class="text-gray-800 font-medium text-sm">Web Development</p>
-      </div>
-      <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
-    </button>
-
-    <button class="flex items-center justify-between bg-white rounded-lg shadow-md px-4 py-3 hover:shadow-lg transition duration-300">
-      <div class="flex items-center gap-3">
-        <i class="fa-solid fa-pen-nib text-[#20B486] text-lg"></i>
-        <p class="text-gray-800 font-medium text-sm">Graphic Design</p>
-      </div>
-      <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
-    </button>
-
-    <button class="flex items-center justify-between bg-white rounded-lg shadow-md px-4 py-3 hover:shadow-lg transition duration-300">
-      <div class="flex items-center gap-3">
-        <i class="fa-solid fa-bullhorn text-[#20B486] text-lg"></i>
-        <p class="text-gray-800 font-medium text-sm">Digital Marketing</p>
-      </div>
-      <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
-    </button>
-
-    <button class="flex items-center justify-between bg-white rounded-lg shadow-md px-4 py-3 hover:shadow-lg transition duration-300">
-      <div class="flex items-center gap-3">
-        <i class="fa-solid fa-database text-[#20B486] text-lg"></i>
-        <p class="text-gray-800 font-medium text-sm">Data Science</p>
-      </div>
-      <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
-    </button>
-
-    <button class="flex items-center justify-between bg-white rounded-lg shadow-md px-4 py-3 hover:shadow-lg transition duration-300">
-      <div class="flex items-center gap-3">
-        <i class="fa-solid fa-mobile-screen-button text-[#20B486] text-lg"></i>
-        <p class="text-gray-800 font-medium text-sm">App Development</p>
-      </div>
-      <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
-    </button>
-
-    <button class="flex items-center justify-between bg-white rounded-lg shadow-md px-4 py-3 hover:shadow-lg transition duration-300">
-      <div class="flex items-center gap-3">
-        <i class="fa-solid fa-camera text-[#20B486] text-lg"></i>
-        <p class="text-gray-800 font-medium text-sm">Photography</p>
-      </div>
-      <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
-    </button>
-
-    <button class="flex items-center justify-between bg-white rounded-lg shadow-md px-4 py-3 hover:shadow-lg transition duration-300">
-      <div class="flex items-center gap-3">
-        <i class="fa-solid fa-language text-[#20B486] text-lg"></i>
-        <p class="text-gray-800 font-medium text-sm">Language Learning</p>
-      </div>
-      <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
-    </button>
-
-    <button class="flex items-center justify-between bg-white rounded-lg shadow-md px-4 py-3 hover:shadow-lg transition duration-300">
-      <div class="flex items-center gap-3">
-        <i class="fa-solid fa-chart-line text-[#20B486] text-lg"></i>
-        <p class="text-gray-800 font-medium text-sm">Business Growth</p>
-      </div>
-      <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
-    </button>
-
-    <button class="flex items-center justify-between bg-white rounded-lg shadow-md px-4 py-3 hover:shadow-lg transition duration-300">
-      <div class="flex items-center gap-3">
-        <i class="fa-solid fa-music text-[#20B486] text-lg"></i>
-        <p class="text-gray-800 font-medium text-sm">Music</p>
-      </div>
-      <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
-    </button>
-
-    <button class="flex items-center justify-between bg-white rounded-lg shadow-md px-4 py-3 hover:shadow-lg transition duration-300">
-      <div class="flex items-center gap-3">
-        <i class="fa-solid fa-palette text-[#20B486] text-lg"></i>
-        <p class="text-gray-800 font-medium text-sm">Arts & Drawing</p>
-      </div>
-      <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
-    </button>
-
-    <button class="flex items-center justify-between bg-white rounded-lg shadow-md px-4 py-3 hover:shadow-lg transition duration-300">
-      <div class="flex items-center gap-3">
-        <i class="fa-solid fa-video text-[#20B486] text-lg"></i>
-        <p class="text-gray-800 font-medium text-sm">Video Editing</p>
-      </div>
-      <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
-    </button>
-
-    <button class="flex items-center justify-between bg-white rounded-lg shadow-md px-4 py-3 hover:shadow-lg transition duration-300">
-      <div class="flex items-center gap-3">
-        <i class="fa-solid fa-user-tie text-[#20B486] text-lg"></i>
-        <p class="text-gray-800 font-medium text-sm">Entrepreneurship</p>
-      </div>
-      <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
-    </button>
-
-  </div>
-</section>
-
-<!-- instructor sections -->
-<section class="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-20 bg-[rgba(233,248,243,0.7)] py-12 text-gray-900">
-
-  <!-- Section Title -->
-  <div class="text-center mb-10">
-    <h2 class="text-3xl md:text-4xl font-semibold mb-4">
-      Our <span class="text-[#20B486]">Top Instructors</span>
-    </h2>
-    <p class="text-gray-600 max-w-2xl mx-auto">
-      Meet our expert instructors who are passionate about helping you learn and grow in your career.
-    </p>
-  </div>
-
-  <!-- Cards Grid -->
-  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
-
-    <!-- Card 1 -->
-    <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition duration-300 p-4">
-      <img src="./assets/Pasted image (7).png" alt="Instructor" class="w-full h-48 object-cover rounded-lg mb-4">
-      <h4 class="text-lg font-semibold text-gray-800 mb-2">Sarah Johnson</h4>
-      <p class="text-gray-600 text-sm">Web Development Instructor with 5+ years of experience.</p>
+<!-- Button Categories -->
+<section class="bg-white">
+  <div class="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-20 py-12 text-gray-800">
+    <div class="text-start mb-10">
+      <h2 class="text-3xl md:text-4xl font-semibold mb-4">Explore Our <span class="text-[#20B486]">Categories</span></h2>
+      <p class="text-gray-600 ">Choose from a variety of courses designed to help you achieve your learning goals.</p>
     </div>
-
-    <!-- Card 2 -->
-    <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition duration-300 p-4">
-      <img src="./assets/Pasted image (8).png" alt="Instructor" class="w-full h-48 object-cover rounded-lg mb-4">
-      <h4 class="text-lg font-semibold text-gray-800 mb-2">Michael Smith</h4>
-      <p class="text-gray-600 text-sm">Digital Marketing Specialist and certified Google Trainer.</p>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+  <!-- 1 -->
+  <button class="flex items-center justify-between bg-white rounded-lg shadow-md px-4 py-3 hover:shadow-lg transition duration-300">
+    <div class="flex items-center gap-3">
+      <i class="fa-solid fa-laptop-code text-[#20B486] text-lg"></i>
+      <p class="text-gray-800 font-medium text-sm">Web Development</p>
     </div>
+    <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
+  </button>
 
-    <!-- Card 3 -->
-    <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition duration-300 p-4">
-      <img src="./assets/Pasted image (10).png" alt="Instructor" class="w-full h-48 object-cover rounded-lg mb-4">
-      <h4 class="text-lg font-semibold text-gray-800 mb-2">Emily Brown</h4>
-      <p class="text-gray-600 text-sm">UI/UX Designer with a passion for creating modern interfaces.</p>
+  <!-- 2 -->
+  <button class="flex items-center justify-between bg-white rounded-lg shadow-md px-4 py-3 hover:shadow-lg transition duration-300">
+    <div class="flex items-center gap-3">
+      <i class="fa-solid fa-paint-brush text-[#20B486] text-lg"></i>
+      <p class="text-gray-800 font-medium text-sm">Design</p>
     </div>
+    <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
+  </button>
 
-    <!-- Card 4 -->
-    <div class="bg-white rounded-lg shadow-md hover:shadow-lg transition duration-300 p-4">
-      <img src="./assets/Pasted image (11).png" alt="Instructor" class="w-full h-48 object-cover rounded-lg mb-4">
-      <h4 class="text-lg font-semibold text-gray-800 mb-2">James Wilson</h4>
-      <p class="text-gray-600 text-sm">Data Science mentor with hands-on machine learning expertise.</p>
+  <!-- 3 -->
+  <button class="flex items-center justify-between bg-white rounded-lg shadow-md px-4 py-3 hover:shadow-lg transition duration-300">
+    <div class="flex items-center gap-3">
+      <i class="fa-solid fa-chart-line text-[#20B486] text-lg"></i>
+      <p class="text-gray-800 font-medium text-sm">Marketing</p>
     </div>
+    <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
+  </button>
+
+  <!-- 4 -->
+  <button class="flex items-center justify-between bg-white rounded-lg shadow-md px-4 py-3 hover:shadow-lg transition duration-300">
+    <div class="flex items-center gap-3">
+      <i class="fa-solid fa-briefcase text-[#20B486] text-lg"></i>
+      <p class="text-gray-800 font-medium text-sm">Business</p>
+    </div>
+    <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
+  </button>
+
+  <!-- 5 -->
+  <button class="flex items-center justify-between bg-white rounded-lg shadow-md px-4 py-3 hover:shadow-lg transition duration-300">
+    <div class="flex items-center gap-3">
+      <i class="fa-solid fa-language text-[#20B486] text-lg"></i>
+      <p class="text-gray-800 font-medium text-sm">Language</p>
+    </div>
+    <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
+  </button>
+
+  <!-- 6 -->
+  <button class="flex items-center justify-between bg-white rounded-lg shadow-md px-4 py-3 hover:shadow-lg transition duration-300">
+    <div class="flex items-center gap-3">
+      <i class="fa-solid fa-database text-[#20B486] text-lg"></i>
+      <p class="text-gray-800 font-medium text-sm">Data Science</p>
+    </div>
+    <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
+  </button>
+
+  <!-- 7 -->
+  <button class="flex items-center justify-between bg-white rounded-lg shadow-md px-4 py-3 hover:shadow-lg transition duration-300">
+    <div class="flex items-center gap-3">
+      <i class="fa-solid fa-mobile-screen text-[#20B486] text-lg"></i>
+      <p class="text-gray-800 font-medium text-sm">App Development</p>
+    </div>
+    <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
+  </button>
+
+  <!-- 8 -->
+  <button class="flex items-center justify-between bg-white rounded-lg shadow-md px-4 py-3 hover:shadow-lg transition duration-300">
+    <div class="flex items-center gap-3">
+      <i class="fa-solid fa-camera text-[#20B486] text-lg"></i>
+      <p class="text-gray-800 font-medium text-sm">Photography</p>
+    </div>
+    <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
+  </button>
+
+  <!-- 9 -->
+  <button class="flex items-center justify-between bg-white rounded-lg shadow-md px-4 py-3 hover:shadow-lg transition duration-300">
+    <div class="flex items-center gap-3">
+      <i class="fa-solid fa-chart-pie text-[#20B486] text-lg"></i>
+      <p class="text-gray-800 font-medium text-sm">Finance</p>
+    </div>
+    <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
+  </button>
+
+  <!-- 10 -->
+  <button class="flex items-center justify-between bg-white rounded-lg shadow-md px-4 py-3 hover:shadow-lg transition duration-300">
+    <div class="flex items-center gap-3">
+      <i class="fa-solid fa-code text-[#20B486] text-lg"></i>
+      <p class="text-gray-800 font-medium text-sm">Programming</p>
+    </div>
+    <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
+  </button>
+
+  <!-- 11 -->
+  <button class="flex items-center justify-between bg-white rounded-lg shadow-md px-4 py-3 hover:shadow-lg transition duration-300">
+    <div class="flex items-center gap-3">
+      <i class="fa-solid fa-music text-[#20B486] text-lg"></i>
+      <p class="text-gray-800 font-medium text-sm">Music</p>
+    </div>
+    <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
+  </button>
+
+  <!-- 12 -->
+  <button class="flex items-center justify-between bg-white rounded-lg shadow-md px-4 py-3 hover:shadow-lg transition duration-300">
+    <div class="flex items-center gap-3">
+      <i class="fa-solid fa-heart-pulse text-[#20B486] text-lg"></i>
+      <p class="text-gray-800 font-medium text-sm">Health & Fitness</p>
+    </div>
+    <i class="fa-solid fa-arrow-up text-gray-500 transform rotate-[30deg]"></i>
+  </button>
+</div>
 
   </div>
 </section>
 
-
-<!-- achivement section -->
-
-<section class="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-20 py-12 overflow-visible">
-  <!-- Title -->
-  <h2 class="text-3xl font-bold mb-2 text-center md:text-left">Our <span class="text-[#20B486]">Achivement</span></h2>
-  <p class="text-gray-600 mb-8 text-center md:text-left">
-    Various versions have evolved over the years, sometimes by accident, 
-  </p>
-
-  <!-- Parent Div -->
-  <div class="flex flex-col md:flex-row items-center justify-between gap-4 md:gap-6 w-full">
-    <!-- Left Div -->
-    <div class="grid grid-cols-2 gap-6 w-full md:w-1/2 mb-10 px-4">
-      <!-- Icon 1 -->
-      <div class="flex items-center gap-3">
-        <i class="fa-solid fa-user-graduate text-3xl text-[#20B486]"></i>
-        <span class="font-semibold text-lg">Students</span>
-      </div>
-
-      <!-- Icon 2 -->
-      <div class="flex items-center gap-3">
-        <i class="fa-solid fa-users text-3xl text-pink-500"></i>
-        <span class="font-semibold text-lg">Users</span>
-      </div>
-
-      <!-- Icon 3 -->
-      <div class="flex items-center gap-3">
-        <i class="fa-solid fa-video text-3xl text-pink-500"></i>
-        <span class="font-semibold text-lg">Videos</span>
-      </div>
-
-      <!-- Icon 4 -->
-      <div class="flex items-center gap-3">
-        <i class="fa-solid fa-graduation-cap text-3xl text-[#20B486]"></i>
-        <span class="font-semibold text-lg">Education</span>
-      </div>
+<!-- Instructor Section -->
+<section class="bg-[rgba(255,250,245,1)]">
+  <div class="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-20 py-12 text-gray-900">
+    <div class="text-start mb-10">
+      <h2 class="text-3xl md:text-4xl font-semibold mb-4">Our <span class="text-[#20B486]">Top Instructors</span></h2>
+      <p class="text-gray-600 ">Meet our expert instructors who are passionate about helping you learn and grow in your career.</p>
     </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6  p-6 rounded-xl bg-white/40">
+  <div class="bg-white rounded-lg shadow-2xl hover:shadow-[0_8px_30px_rgba(0,0,0,0.2)] transition duration-300 p-4">
+    <img src="./assets/Pasted image (10).png" alt="Instructor" class="w-full h-48 object-cover rounded-lg mb-4">
+    <h4 class="text-lg font-semibold text-gray-800 mb-2">Sarah Johnson</h4>
+    <p class="text-gray-600 text-sm">Web Development Instructor with 5+ years of experience.</p>
+  </div>
 
-    <!-- Right Div -->
-    <div class="relative flex items-end justify-center w-full md:w-1/2 h-64">
-      
-      <!-- Decorative Elements -->
-      <i class="fa-solid fa-star absolute top-4 left-8 text-blue-500 text-2xl z-20"></i>
-      <div class="absolute top-8 right-12 w-3 h-3 bg-[#20B486] rounded-full z-20"></div>
-      <div class="absolute top-20 right-4 w-2 h-2 bg-yellow-400 rounded-full z-20"></div>
-      <div class="absolute bottom-20 right-8 w-2.5 h-2.5 bg-red-400 rounded-full z-20"></div>
-      <div class="absolute bottom-8 left-4 w-2 h-2 bg-gray-800 rounded-full z-20"></div>
-      <div class="absolute bottom-4 left-12 w-1.5 h-1.5 bg-gray-800 rounded-full z-20"></div>
-      <i class="fa-solid fa-star absolute bottom-2 right-20 text-yellow-400 text-lg z-20"></i>
+  <div class="bg-white rounded-lg shadow-2xl hover:shadow-[0_8px_30px_rgba(0,0,0,0.2)] transition duration-300 p-4">
+    <img src="./assets/Pasted image (11).png" alt="Instructor" class="w-full h-48 object-cover rounded-lg mb-4">
+    <h4 class="text-lg font-semibold text-gray-800 mb-2">Michael Lee</h4>
+    <p class="text-gray-600 text-sm">Digital Marketing Expert & Instructor.</p>
+  </div>
 
-      <!-- Background Shape (positioned at bottom) -->
-      <div class="absolute bg-[#FFC27A] rounded-[80px] w-[260px] h-[230px] bottom-0 left-1/2 -translate-x-1/2 z-0"></div>
+  <div class="bg-white rounded-lg shadow-2xl hover:shadow-[0_8px_30px_rgba(0,0,0,0.2)] transition duration-300 p-4">
+    <img src="./assets/Pasted image (8).png" alt="Instructor" class="w-full h-48 object-cover rounded-lg mb-4">
+    <h4 class="text-lg font-semibold text-gray-800 mb-2">Emma Watson</h4>
+    <p class="text-gray-600 text-sm">UI/UX Design Specialist & Mentor.</p>
+  </div>
 
-      <!-- Image (sits on top of background, extends above) -->
-      <img
-        src="./assets/Pasted image (15).png"
-        alt="Feature"
-        class="absolute z-10 w-56 h-70 object-cover object-top rounded-xl shadow-lg bottom-0 left-1/2 -translate-x-1/2"
-        style="object-position: top center;"
-      />
-    </div>
-  </div> 
+  <div class="bg-white rounded-lg shadow-2xl hover:shadow-[0_8px_30px_rgba(0,0,0,0.2)] transition duration-300 p-4">
+    <img src="./assets/Pasted image (7).png" alt="Instructor" class="w-full h-48 object-cover rounded-lg mb-4">
+    <h4 class="text-lg font-semibold text-gray-800 mb-2">David Kim</h4>
+    <p class="text-gray-600 text-sm">Business & Entrepreneurship Coach.</p>
+  </div>
+</div>
+
+  </div>
 </section>
 
-<!-- students feedback -->
+<!-- Achievements -->
+  <section class="py-12 bg-white overflow-visible">
+    <div class="container max-w-[1400px] mx-auto px-6 md:px-12 lg:px-20">
+      <h2 class="text-3xl font-bold mb-2 text-center md:text-left">Our <span class="text-[#20B486]">Achivement</span></h2>
+      <p class="text-gray-600 mb-8 text-center md:text-left">Various versions have evolved over the years, sometimes by accident,</p>
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4 md:gap-6">
+        <!-- Left Icons -->
+        <div class="grid grid-cols-2 gap-6 w-full md:w-1/2 mb-10 px-4">
+          <div class="flex items-center gap-3">
+            <i class="fa-solid fa-user-graduate text-3xl text-[#20B486]"></i>
+            <span class="font-semibold text-lg">Students</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <i class="fa-solid fa-users text-3xl text-pink-500"></i>
+            <span class="font-semibold text-lg">Users</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <i class="fa-solid fa-video text-3xl text-pink-500"></i>
+            <span class="font-semibold text-lg">Videos</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <i class="fa-solid fa-graduation-cap text-3xl text-[#20B486]"></i>
+            <span class="font-semibold text-lg">Education</span>
+          </div>
+        </div>
+        <!-- Right Image -->
+        <div class="relative flex items-end justify-center w-full md:w-1/2 h-64">
+          <div class="absolute bg-[#FFC27A] rounded-[80px] w-[260px] h-[230px] bottom-0 left-1/2 -translate-x-1/2 z-0"></div>
+          <img src="./assets/Pasted image (15).png" class="absolute z-10 w-56 h-70 object-cover object-top rounded-xl shadow-lg bottom-0 left-1/2 -translate-x-1/2" style="object-position: top center;" />
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section class="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-20 py-12">
-  <!-- Card Container -->
-  <div class="flex flex-col md:flex-row justify-center gap-10">
+  <!-- Student Feedback -->
+ <section class="py-12 bg-gray-50">
+  <div class="container max-w-[1400px] mx-auto px-6 md:px-12 lg:px-20 flex flex-col md:flex-row justify-center gap-10">
     
-    <!-- Card 1 -->
-    <div class="bg-white p-6 rounded-2xl shadow-md w-full md:w-1/2">
+    <!-- Feedback Card 1 -->
+    <div class="bg-white p-6 rounded-2xl shadow-2xl hover:shadow-[0_8px_30px_rgba(0,0,0,0.2)] transition duration-300 w-full md:w-1/2">
       <div class="flex justify-between items-start gap-6">
-        <!-- Left: image + span+p -->
         <div class="flex items-center gap-2">
-          <div>
-            <img
-              src="./assets/Pasted image (12).png"
-              alt="Feature"
-              class="w-16 h-16 rounded-xl object-cover"
-            />
-          </div>
+          <img src="./assets/Pasted image (12).png" class="w-16 h-16 rounded-xl object-cover" />
           <div class="flex flex-col gap-1">
             <span class="text-lg font-semibold">Interactive Learning</span>
             <p class="text-gray-600 text-sm">UI-UX Designer.</p>
           </div>
         </div>
-        <!-- Right: Icon -->
-        <div>
-          <i class="fa-solid fa-star text-[#20B486] text-2xl"></i>
-        </div>
+        <!-- Quotation Mark -->
+        <span class="text-[#20B486] text-8xl font-serif leading-none">"</span>
       </div>
-      <!-- Bottom paragraph -->
       <p class="text-gray-700 mt-4">
-        Ut pharetra ipsum nec leo blandit, sit amet tincidunt eros pharetra. Nam sed imperdiet turpis. In hac habitasse platea dictumst. Praesent nulla massa, hendrerit vestibulum gravida in, feugiat auctor felis.
+        Ut pharetra ipsum nec leo blandit, sit amet tincidunt eros pharetra. Nam sed imperdiet turpis...
       </p>
     </div>
 
-    <!-- Card 2 -->
-    <div class="bg-white p-6 rounded-2xl shadow-md w-full md:w-1/2">
+    <!-- Feedback Card 2 -->
+    <div class="bg-white p-6 rounded-2xl shadow-2xl hover:shadow-[0_8px_30px_rgba(0,0,0,0.2)] transition duration-300 w-full md:w-1/2">
       <div class="flex justify-between items-start gap-6">
         <div class="flex items-center gap-2">
-          <div>
-            <img
-              src="./assets/Pasted image (13).png"
-              alt="Feature"
-              class="w-16 h-16 rounded-xl object-cover"
-            />
-          </div>
+          <img src="./assets/Pasted image (13).png" class="w-16 h-16 rounded-xl object-cover" />
           <div class="flex flex-col gap-1">
             <span class="text-lg font-semibold">Expert Mentorship</span>
             <p class="text-gray-600 text-sm">UI-UX Designer.</p>
           </div>
         </div>
-        <div>
-          <i class="fa-solid fa-star text-[#20B486] text-2xl"></i>
-        </div>
+        <!-- Quotation Mark -->
+        <span class="text-[#20B486] text-8xl font-serif leading-none">"</span>
       </div>
       <p class="text-gray-700 mt-4">
-      Ut pharetra ipsum nec leo blandit, sit amet tincidunt eros pharetra. Nam sed imperdiet turpis. In hac habitasse platea dictumst. Praesent nulla massa, hendrerit vestibulum gravida in, feugiat auctor felis.
+        Ut pharetra ipsum nec leo blandit, sit amet tincidunt eros pharetra. Nam sed imperdiet turpis...
       </p>
     </div>
 
   </div>
 </section>
 
-<!-- footer section -->
-<footer class="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-20 py-12">
-  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
+
+
+<!-- Footer -->
+<footer class="bg-[rgba(233,248,243,1)] rounded-lg">
+  <div class="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-20 py-12 grid grid-cols-1 md:grid-cols-4 gap-8 text-gray-700">
     
-    <!-- 1st Div: Contact -->
-    <div class="flex flex-col gap-4">
-      <h2 class="text-2xl  font-bold italic text-[#FFC27A]">
-        <span class="text-[#20B486] italic">e</span>Dex
-      </h2>
-      <h4 class="text-lg font-semibold">Contact</h4>
-      <p>123 Main Street</p>
-      <p>info@company.com</p>
-      <p>+880 123 456 789</p>
-      <!-- Social Icons -->
-      <div class="flex items-center gap-4 mt-2 text-[#20B486] text-xl">
-        <i class="fab fa-facebook-f"></i>
-        <i class="fab fa-linkedin-in"></i>
-        <i class="fab fa-shopify"></i>
-        <i class="fab fa-instagram"></i>
+    <!-- About -->
+    <div>
+      <h4 class="text-lg italic font-semibold text-[#20B486] mb-4">e<span class="text-orange-400">Dex</span></h4>
+      <p class="text-gray-600 text-sm">
+        eDex is an online learning platform providing thousands of courses from top instructors around the world.
+      </p>
+      <div class="flex items-center space-x-4 mt-4">
+        <i class="fa-brands fa-facebook-f text-[#20B486] hover:text-green-600 cursor-pointer"></i>
+        <i class="fa-brands fa-twitter text-[#20B486] hover:text-green-600 cursor-pointer"></i>
+        <i class="fa-brands fa-linkedin-in text-[#20B486] hover:text-green-600 cursor-pointer"></i>
+        <i class="fa-brands fa-instagram text-[#20B486] hover:text-green-600 cursor-pointer"></i>
       </div>
     </div>
 
-    <!-- 2nd Div: Useful Links -->
-    <div class="flex flex-col gap-2">
-      <h4 class="text-lg font-semibold">Useful Links</h4>
-      <p>Home</p>
-      <p>About Us</p>
-      <p>Services</p>
-      <p>Portfolio</p>
-      <p>Contact</p>
+    <!-- Quick Links -->
+    <div>
+      <h4 class="text-lg font-semibold text-gray-900 mb-4">Quick Links</h4>
+      <ul class="space-y-2 text-gray-600 text-sm">
+        <li><a href="#" class="hover:text-[#20B486] transition">Home</a></li>
+        <li><a href="#" class="hover:text-[#20B486] transition">About</a></li>
+        <li><a href="#" class="hover:text-[#20B486] transition">Courses</a></li>
+        <li><a href="#" class="hover:text-[#20B486] transition">Blog</a></li>
+        <li><a href="#" class="hover:text-[#20B486] transition">Contact</a></li>
+      </ul>
     </div>
 
-    <!-- 3rd Div: Support -->
-    <div class="flex flex-col gap-2">
-      <h4 class="text-lg font-semibold">Support</h4>
-      <p>FAQ</p>
-      <p>Help Center</p>
-      <p>Terms & Conditions</p>
-      <p>Privacy Policy</p>
-      <p>Feedback</p>
+    <!-- Resources -->
+    <div>
+      <h4 class="text-lg font-semibold text-gray-900 mb-4">Resources</h4>
+      <ul class="space-y-2 text-gray-600 text-sm">
+        <li><a href="#" class="hover:text-[#20B486] transition">Help Center</a></li>
+        <li><a href="#" class="hover:text-[#20B486] transition">Privacy Policy</a></li>
+        <li><a href="#" class="hover:text-[#20B486] transition">Terms of Service</a></li>
+        <li><a href="#" class="hover:text-[#20B486] transition">FAQs</a></li>
+      </ul>
     </div>
 
-    <!-- 4th Div: Newsletter -->
-    <div class="flex flex-col gap-3">
-      <h4 class="text-lg font-semibold">Newsletter</h4>
-      <p>Subscribe to our newsletter</p>
-      <input
-        type="email"
-        placeholder="Enter your email"
-        class="border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#20B486]"
-      />
-      <button class="mt-2 bg-[#20B486] text-white px-4 py-2 rounded-lg">
-        Subscribe
-      </button>
+    <!-- Newsletter -->
+    <div>
+      <h4 class="text-lg font-semibold text-gray-900 mb-4">Subscribe</h4>
+      <p class="text-gray-600 text-sm mb-4">
+        Subscribe to our newsletter to get the latest updates and offers.
+      </p>
+      <div class="flex">
+        <input 
+          type="email" 
+          placeholder="Enter your email" 
+          class="w-full px-4 py-2 rounded-l-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#20B486]" 
+        />
+        <button class="bg-[#20B486] text-white px-4 py-2 rounded-r-lg hover:bg-green-600 transition">
+          Subscribe
+        </button>
+      </div>
     </div>
+  </div>
 
+  <!-- Bottom Section -->
+  <div class="bg-gray-200 text-gray-600 text-sm text-center py-4 mt-6 rounded-b-lg">
+    &copy; 2025 eDex. All rights reserved.
   </div>
 </footer>
-
 
 
 </body>
